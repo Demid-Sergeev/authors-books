@@ -1,14 +1,19 @@
 <?php
 
 // This is the database connection configuration.
-return array(
-	'connectionString' => 'sqlite:'.dirname(__FILE__).'/../data/testdrive.db',
-	// uncomment the following lines to use a MySQL database
-	/*
+// Local overrides go in database-local.php (not committed to git).
+$config = [
 	'connectionString' => 'mysql:host=localhost;dbname=testdrive',
 	'emulatePrepare' => true,
 	'username' => 'root',
 	'password' => '',
 	'charset' => 'utf8',
-	*/
-);
+];
+
+$localFile = dirname(__FILE__) . '/database-local.php';
+
+if (file_exists($localFile)) {
+	$config = CMap::mergeArray($config, require($localFile));
+}
+
+return $config;

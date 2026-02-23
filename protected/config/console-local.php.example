@@ -1,0 +1,5 @@
+<?php
+
+// Copy this file to console-local.php and add your local overrides.
+// console-local.php is git-ignored and will not be committed.
+return [];

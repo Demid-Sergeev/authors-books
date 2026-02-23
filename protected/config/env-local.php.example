@@ -1,0 +1,6 @@
+<?php
+
+// Copy this file to env-local.php for local development.
+// env-local.php is git-ignored and will not be committed.
+define('YII_DEBUG', false);
+define('YII_TRACE_LEVEL', 3);

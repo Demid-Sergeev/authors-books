@@ -1,0 +1,22 @@
+<?php
+
+// Copy this file to main-local.php and add your local overrides.
+// main-local.php is git-ignored and will not be committed.
+return [
+	'modules' => [
+		// Example: enable Gii locally
+		// 'gii' => [
+		// 	'class' => 'system.gii.GiiModule',
+		// 	'password' => 'your-password',
+		// 	'ipFilters' => ['127.0.0.1', '::1'],
+		// ],
+	],
+	'components' => [
+		// Example: enable debug log locally
+		// 'log' => [
+		// 	'routes' => [
+		// 		['class' => 'CWebLogRoute'],
+		// 	],
+		// ],
+	],
+];

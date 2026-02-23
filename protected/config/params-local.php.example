@@ -1,0 +1,8 @@
+<?php
+
+// Copy this file to params-local.php and fill in your local values.
+// params-local.php is git-ignored and will not be committed.
+return [
+	'adminEmail' => 'you@example.com',
+	'smsPilotApiKey' => 'YOUR_SMS_PILOT_API_KEY',
+];

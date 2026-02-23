@@ -1,0 +1,45 @@
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config files (contain credentials and environment-specific settings)
+protected/config/*-local.php
+
+# Runtime and generated files
+protected/runtime/*
+!protected/runtime/.gitignore
+
+# Assets (published by Yii at runtime)
+assets/*
+!assets/.gitignore
+
+# Composer
+protected/vendor/*
+!protected/vendor/smspilot.class.php
+!protected/vendor/.gitignore
+
+# Node (if used for frontend assets)
+node_modules/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+#uploaded images
+/images
